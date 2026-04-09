@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio de Juan José Tabares Triviño — Backend Developer especializado en Python, Django REST y APIs escalables." />
+  <title>Juan José Tabares Triviño | Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <a class="skip-link" href="#proyectos">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio">JJTT</a>
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">Backend &amp; APIs</p>
+        <h1 class="hero-title">Juan José Tabares Triviño</h1>
+        <p class="hero-role">Backend Developer <span class="role-sep">|</span> Python &amp; Django REST</p>
+        <p class="hero-description">
+          Desarrollo de APIs escalables y automatización con inteligencia artificial.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn-secondary" href="#contacto">Contacto</a>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section id="sobre-mi" class="section about">
+      <div class="container">
+        <h2 class="section-title">Sobre mí</h2>
+        <div class="about-card">
+          <p class="about-text">
+            Desarrollador enfocado en backend con experiencia en creación de APIs REST, modelado de datos y automatización de procesos con inteligencia artificial. Me caracterizo por ser proactivo, con pensamiento analítico y aprendizaje continuo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Proyectos</h2>
+        <p class="section-intro">Selección de trabajo reciente en APIs, seguridad e integración con IA.</p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card-header">
+              <span class="project-badge project-badge--blue">REST API</span>
+              <h3 class="project-name">API de Gestión de Productos</h3>
+            </div>
+            <p class="project-desc">
+              API REST completa para administración de catálogo: CRUD, autenticación JWT y persistencia en PostgreSQL. Pensada para escalar y consumirse desde clientes web o móvil.
+            </p>
+            <ul class="tech-tags" aria-label="Tecnologías">
+              <li>Django REST</li>
+              <li>PostgreSQL</li>
+              <li>JWT</li>
+              <li>CRUD</li>
+            </ul>
+            <div class="endpoints">
+              <p class="endpoints-label">Endpoints (ejemplo)</p>
+              <ul class="endpoints-list">
+                <li><code>GET</code> <span>/api/products/</span></li>
+                <li><code>POST</code> <span>/api/products/</span></li>
+                <li><code>GET</code> <span>/api/products/{id}/</span></li>
+                <li><code>PUT</code> <span>/api/products/{id}/</span></li>
+                <li><code>PATCH</code> <span>/api/products/{id}/</span></li>
+                <li><code>DELETE</code> <span>/api/products/{id}/</span></li>
+              </ul>
+            </div>
+            <a class="btn btn-ghost" href="https://github.com/juantabares1" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-header">
+              <span class="project-badge project-badge--purple">IA &amp; integración</span>
+              <h3 class="project-name">AI Backend Assistant</h3>
+            </div>
+            <p class="project-desc">
+              Backend que orquesta flujos con n8n y modelos Claude para asistencia automatizada: encadenamiento de tareas, respuestas contextuales y extensión vía Django.
+            </p>
+            <ul class="tech-tags" aria-label="Tecnologías">
+              <li>Django</li>
+              <li>n8n</li>
+              <li>Claude</li>
+            </ul>
+            <p class="project-note">Flujos configurables y capa API para disparar automatizaciones de forma segura.</p>
+            <a class="btn btn-ghost" href="https://github.com/juantabares1" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-header">
+              <span class="project-badge project-badge--green">Seguridad</span>
+              <h3 class="project-name">Sistema de autenticación</h3>
+            </div>
+            <p class="project-desc">
+              Módulo de autenticación con JWT, roles y flujos de registro e inicio de sesión. Base para aplicaciones multi-rol y APIs protegidas por permisos granulares.
+            </p>
+            <ul class="tech-tags" aria-label="Tecnologías">
+              <li>JWT</li>
+              <li>Roles</li>
+              <li>Login</li>
+              <li>Registro</li>
+            </ul>
+            <div class="endpoints">
+              <p class="endpoints-label">Endpoints (ejemplo)</p>
+              <ul class="endpoints-list">
+                <li><code>POST</code> <span>/api/auth/register/</span></li>
+                <li><code>POST</code> <span>/api/auth/login/</span></li>
+                <li><code>POST</code> <span>/api/auth/token/refresh/</span></li>
+                <li><code>GET</code> <span>/api/users/me/</span></li>
+              </ul>
+            </div>
+            <a class="btn btn-ghost" href="https://github.com/juantabares1" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section stack">
+      <div class="container">
+        <h2 class="section-title">Stack tecnológico</h2>
+        <div class="stack-grid">
+          <div class="stack-block">
+            <h3 class="stack-block-title">Backend</h3>
+            <ul class="stack-list">
+              <li>Python</li>
+              <li>Django</li>
+              <li>Node.js</li>
+            </ul>
+          </div>
+          <div class="stack-block">
+            <h3 class="stack-block-title">Bases de datos</h3>
+            <ul class="stack-list">
+              <li>PostgreSQL</li>
+              <li>MongoDB</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="stack-block">
+            <h3 class="stack-block-title">Herramientas</h3>
+            <ul class="stack-list">
+              <li>Docker</li>
+              <li>Git</li>
+            </ul>
+          </div>
+          <div class="stack-block">
+            <h3 class="stack-block-title">IA y automatización</h3>
+            <ul class="stack-list">
+              <li>Cursor</li>
+              <li>Claude</li>
+              <li>n8n</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+        <div class="contact-card">
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:juanjosetabarestrivino@gmail.com">juanjosetabarestrivino@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Celular:</span>
+              <a href="tel:+573242747801">+57 324 274 7801</a>
+            </li>
+            <li>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/juantabares1" target="_blank" rel="noopener noreferrer">juantabares1</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/juantabarest" target="_blank" rel="noopener noreferrer">juantabarest</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-text">&copy; Juan José Tabares Triviño — Backend Developer</p>
+    </div>
+  </footer>
+</body>
+</html>
